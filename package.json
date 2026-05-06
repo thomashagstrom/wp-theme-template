@@ -34,7 +34,7 @@
     "verify": "npm run lint && npm run ts && npm run test:init-theme && npm run test:prepare && playwright test tests/e2e/mobile-overflow.spec.js tests/e2e/visual-layout.spec.js tests/e2e/a11y.spec.js tests/e2e/analytics-events.spec.js tests/e2e/navigation.spec.js tests/e2e/shopify-products.spec.js"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.10.2",
+    "@axe-core/playwright": "^4.11.3",
     "@playwright/test": "^1.58.2",
     "conventional-changelog-cli": "^5.0.0",
     "rimraf": "^6.1.3"
